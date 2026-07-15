@@ -1,0 +1,8 @@
+/release
+/build
+/.tmp
+*sh
+*elf
+*lst
+*nacp
+*nro
